@@ -1,0 +1,22 @@
+{
+  "google": {
+    "name": "Carhei Consultores",
+    "category": "Consultoría de recursos humanos",
+    "address": "Costa del Este, Ave. La Rotonda Edificio Prime Time Tower, Piso 7, Oficina, 7-C, Panamá",
+    "phone": "264-8480",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 8 a.m. a 5 p.m., Copiar el horario de atención"
+    },
+    "rating": "",
+    "review_count": "",
+    "reviews": [],
+    "photos_downloaded": []
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T19:35:52.730409"
+}
